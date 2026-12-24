@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Peak Energy is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Peak Energy is a US energy storage company that designs, manufactures and deploys grid-scale sodium-ion battery storage systems for AI data centers, utilities and independent power producers. Its Peak Grid Storage product is a fully passive system that runs without active cooling or augmentation, with grid operations in Watkins, Colorado since August 2025. It has ESS engineering in Burlingame, California and cell R&D in Broomfield, Colorado. No public developer API or documentation was found on its website.
 
-**Areas:** Company
+**Areas:** Company · Energy Storage · Sodium-Ion Batteries · Grid Storage · Clean Energy · Manufacturing
 
 ## Peak Energy on APIs.io
 
@@ -82,38 +82,50 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Peak Energy Domain Security](https://apis.io/security/peak-energy/peak-energy-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Peak Energy Plans Pricing](https://apis.io/plans/peak-energy/peak-energy-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Peak Energy Rate Limits](https://apis.io/rate-limits/peak-energy/peak-energy-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://forgeglobal.com/peak-energy_stock/)
+- [Website](https://peakenergy.com)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-18
+**Kin Score 3.7** — minimal · rubric 0.30.0 · scored 2026-12-24
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 6.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
@@ -129,10 +141,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
-| Markdown Negotiation | na |
+| Markdown Negotiation | yes |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/peak-energy/](https://apis.io/providers/peak-energy/).
 
